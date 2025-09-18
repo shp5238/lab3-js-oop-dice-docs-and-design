@@ -1,3 +1,31 @@
+# OS files
+.DS
+Store
+_
+Thumbs.db
+*
+.swp
+*
+.swo
+*~
+# Node Modules
+node
+modules/
+_
+# IDE files
+.vscode/
+.idea/
+*
+.sublime-
+*
+# Documentation build output (for future)
+docs/api/
+docs/generated/
+# Local environment files
+.env
+.env.local
+
+
 # Logs
 logs
 *.log
