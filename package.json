@@ -1,0 +1,39 @@
+{
+  "name": "lab3-js-oop-dice-docs-and-design",
+  "version": "0.1.0",
+  "description": "lab3 demo",
+  "homepage": "https://github.com/shp5238/lab3-js-oop-dice-docs-and-design#readme",
+  "bugs": {
+    "url": "https://github.com/shp5238/lab3-js-oop-dice-docs-and-design/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shp5238/lab3-js-oop-dice-docs-and-design.git"
+  },
+  "license": "MIT",
+  "author": "Shreya P",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Tests will be added in Step 2\"",
+    "lint": "echo \"Linting will be configured in Step 3\"",
+    "format": "echo \"Formatting will be configured in Step 3\""
+    "docs": "echo \"Documentation generation will be configured in Step 3\""
+  },
+  "keywords":[
+    "dice",
+    "simulation",
+    "oop",
+    "javascript",
+    "testing",
+    "documentation"
+  ],
+  "devDependencies": {
+    "eslint": "^9.35.0",
+    "jsdoc": "^4.0.4",
+    "prettier": "^3.6.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

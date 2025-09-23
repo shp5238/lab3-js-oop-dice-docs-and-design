@@ -1,30 +1,27 @@
 # OS files
-.DS
-Store
-_
+.DS_Store
 Thumbs.db
-*
-.swp
-*
-.swo
+*.swp
+*.swo
 *~
+
 # Node Modules
-node
-modules/
-_
+node_modules/
+
 # IDE files
 .vscode/
 .idea/
-*
-.sublime-
-*
+*.sublime-*
+
 # Documentation build output (for future)
 docs/api/
 docs/generated/
+
 # Local environment files
 .env
 .env.local
-
+.env.*
+!.env.example
 
 # Logs
 logs
@@ -66,10 +63,7 @@ bower_components
 build/Release
 
 # Dependency directories
-node_modules/
 jspm_packages/
-
-# Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
 # TypeScript cache
@@ -93,11 +87,6 @@ web_modules/
 # Yarn Integrity file
 .yarn-integrity
 
-# dotenv environment variable files
-.env
-.env.*
-!.env.example
-
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache
@@ -112,9 +101,7 @@ dist
 
 # Gatsby files
 .cache/
-# Comment in the public line in if your project uses Gatsby and not Next.js
-# https://nextjs.org/blog/next-9-1#public-directory-support
-# public
+# public  # Uncomment if using Gatsby (not Next.js)
 
 # vuepress build output
 .vuepress/dist
@@ -162,6 +149,7 @@ dist
 !.yarn/sdks
 !.yarn/versions
 
-# Vite logs files
+# Vite log files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
