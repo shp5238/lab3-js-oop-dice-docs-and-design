@@ -20,7 +20,7 @@ as constructor parameters.
 - Constructor parameter lists can grow
 - Dependencies still need to be well considered
 ## Example
-` ``javascript
+```javascript
 // Dice roller with injected renderer dependency
 class DiceRoller {
 constructor(renderer) {
@@ -39,7 +39,7 @@ const visualRoller = new DiceRoller(asciiRenderer);
 // Same logic, different output
 textRoller.roll("2d6"); // Output: "You rolled 7 (3, 4)"
 visualRoller.roll("2d6"); // Output: ASCII art of dice faces
-` ``
+```
 ## Alternatives Considered
 1. DI Framework - Additional complexity and dependencies. Always avoid adopting
 complexity until we understand basics
