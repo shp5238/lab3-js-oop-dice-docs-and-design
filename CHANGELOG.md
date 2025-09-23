@@ -4,7 +4,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning]
 (https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
-## [0.1.0] - 2025-01-17
+## [0.1.0] - 2025-09-18
 ### Added
 - Initial project structure and documentation
 - README with project overview and goals
@@ -20,3 +20,16 @@ and this project adheres to [Semantic Versioning]
 design/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/shp5238/lab3-js-oop-dice-docs-and-
 design/releases/tag/v0.1.0
+
+## [0.2.0] - 2025-09-22
+### Added
+- Die class with configurable sides and private fields
+- DiceSet class demonstrating composition pattern
+- DiceNotation parser for standard dice notation (e.g.,
+- Comprehensive unit tests (48 tests total)
+- Test scripts in package.json
+"3d6+2")
+[Unreleased]: https://github.com/shp5238/lab3-js-oop-dice-docs-and-
+design/v0.2.0...HEAD
+[0.2.0]: https://github.com/shp5238/lab3-js-oop-dice-docs-and-
+design/releases/tag/v0.2.0
